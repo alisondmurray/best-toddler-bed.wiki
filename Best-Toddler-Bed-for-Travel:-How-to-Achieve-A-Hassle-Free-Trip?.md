@@ -1,34 +1,18 @@
-Read throughout this post and you are guaranteed with the best toddler bed for travel providing a hassle-free trip with your little one. I will guide you on how to pick the right product with the factors that should be considered during the process. Continue reading and be able to find the best choice!
-Introduction
+*Read throughout this post and you are guaranteed with the best toddler bed for travel providing a hassle-free trip with your little one. I will guide you on how to pick the right product with the factors that should be considered during the process. Continue reading and be able to find the best choice!*
+
+**Introduction**
+
 Are you planning to go on travel yet still doubting whether to go or not because you have a little one with you? Don’t hesitate at all. Indeed, travelling is a lot more fun with family, most especially your kids of course. If you are thinking of the hassle when it comes to letting the kid's rest, worry not since there could be the best toddler bed for travel that will make everything okay.
-Product Comparison Table
+
+**Product Comparison Table**
+
 For a quick glance of the products that I will recommend later in this post, take a look at this table:
-Name	Price	Rating
 
-Hiccapop Inflatable Toddler Travel Bed  
-
-$$	
-4.7
-
-The Shrunks Toddler Travel Bed 
-
-$$	
-4.5
-
-Leachco BumpZZZ Travel Bed 
-
-$$$	
-4.5
-
-AeroBed Air Mattress for Kids 
-
-$$	
-4.2
-
-KidCo Peapod 
-
-$$ 	
-4.1
+| Cột 1 Hàng 1 | Cột 2 | Cột 3| 
+|--------------|-------|------|
+| Hàng 2 | 2 x 1 | 2 x 2 | 2 x 3 | 
+| Hàng 3 | 3 x 1 | 3 x 2 | 3 x 3 | 
+| Hàng 4 | 4 x 1 | 4 x 2 | 4 x 3 | 
 
 What is a Toddler Bed?
 First, you need to know what a toddler bed is exactly. Never think that this is the same with a crib. In its most straightforward definition, toddler travel bed is described as a portable bed that is used by a toddler. It doesn’t have high walls at all. 
