@@ -98,8 +98,7 @@ Indeed, organic materials are excellent! This will ensure that the child will no
 
 Keeping these things in mind will help you buy the best product for your beloved toddler!
 
-
-** Reviews of the Best Toddler Bed for Travel **
+**Reviews of the Best Toddler Bed for Travel**
 
 And now, let us tackle the top options one by one. You will definitely be guided well whether which product is the best to choose by these reviews. 
 
